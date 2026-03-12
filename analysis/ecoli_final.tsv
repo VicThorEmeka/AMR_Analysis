@@ -1,0 +1,58 @@
+AE014075.1 emrA fluoroquinolone antibiotic emrA
+AE014075.1 emrB fluoroquinolone antibiotic emrB
+AE014075.1 emrK tetracycline antibiotic emrK
+AE014075.1 acrB cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic acrB
+AE014075.1 TolC aminocoumarin antibiotic;aminoglycoside antibiotic;carbapenem;cephalosporin;cephamycin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;macrolide antibiotic;penam;penem;peptide antibiotic;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic TolC
+AE014075.1 emrY tetracycline antibiotic emrY
+AE014075.1 marA carbapenem;cephalosporin;cephamycin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;monobactam;penam;penem;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic marA
+AE014075.1 acrD aminoglycoside antibiotic acrD
+AE014075.1 acrD aminoglycoside antibiotic acrD
+AE014075.1 AcrE cephalosporin;cephamycin;fluoroquinolone antibiotic;penam AcrE
+AE014075.1 AcrF cephalosporin;cephamycin;fluoroquinolone antibiotic;penam AcrF
+AE014075.1 gadX fluoroquinolone antibiotic;macrolide antibiotic;penam gadX
+AE014075.1 emrR fluoroquinolone antibiotic emrR
+AE014075.1 CRP fluoroquinolone antibiotic;macrolide antibiotic;penam CRP
+AE014075.1 AcrS cephalosporin;cephamycin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic AcrS
+AE014075.1 H-NS cephalosporin;cephamycin;fluoroquinolone antibiotic;macrolide antibiotic;penam;tetracycline antibiotic H-NS
+AE014075.1 adeJ carbapenem;cephalosporin;diaminopyrimidine antibiotic;fluoroquinolone antibiotic;lincosamide antibiotic;macrolide antibiotic;penem;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic adeJ
+AE014075.1 mdtA aminocoumarin antibiotic mdtA
+AE014075.1 mdtB aminocoumarin antibiotic mdtB
+AE014075.1 mdtC aminocoumarin antibiotic mdtC
+AE014075.1 mdtE fluoroquinolone antibiotic;macrolide antibiotic;penam mdtE
+AE014075.1 mdtF fluoroquinolone antibiotic;macrolide antibiotic;penam mdtF
+AE014075.1 cpxA aminocoumarin antibiotic;aminoglycoside antibiotic cpxA
+AE014075.1 evgA fluoroquinolone antibiotic;macrolide antibiotic;penam;tetracycline antibiotic evgA
+AE014075.1 evgS fluoroquinolone antibiotic;macrolide antibiotic;penam;tetracycline antibiotic evgS
+AE014075.1 mdtH fluoroquinolone antibiotic mdtH
+AE014075.1 Ecol_mdfA disinfecting agents and antiseptics;phenicol antibiotic;tetracycline antibiotic Ecol_mdfA
+AE014075.1 mdtG phosphonic acid antibiotic mdtG
+AE014075.1 tlrC lincosamide antibiotic;macrolide antibiotic tlrC
+AE014075.1 bacA peptide antibiotic bacA
+AE014075.1 ceoB aminoglycoside antibiotic;fluoroquinolone antibiotic ceoB
+AE014075.1 mexY aminoglycoside antibiotic;carbapenem;cephalosporin;cephamycin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;macrolide antibiotic;penam;phenicol antibiotic;tetracycline antibiotic mexY
+AE014075.1 mdtN disinfecting agents and antiseptics;nucleoside antibiotic mdtN
+AE014075.1 mdtO disinfecting agents and antiseptics;nucleoside antibiotic mdtO
+AE014075.1 mdtP disinfecting agents and antiseptics;nucleoside antibiotic mdtP
+AE014075.1 eptA peptide antibiotic eptA
+AE014075.1 ugd peptide antibiotic ugd
+AE014075.1 PmrF peptide antibiotic PmrF
+AE014075.1 gadW fluoroquinolone antibiotic;macrolide antibiotic;penam gadW
+AE014075.1 kdpE aminoglycoside antibiotic kdpE
+AE014075.1 leuO disinfecting agents and antiseptics;nucleoside antibiotic leuO
+AE014075.1 msbA nitroimidazole antibiotic msbA
+AE014075.1 YojI peptide antibiotic YojI
+AE014075.1 Ecol_emrE macrolide antibiotic Ecol_emrE
+AE014075.1 Ecol_acrA cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic Ecol_acrA
+AE014075.1 MuxC aminocoumarin antibiotic;macrolide antibiotic;monobactam;tetracycline antibiotic MuxC
+AE014075.1 Ecol_ampC_BLA cephalosporin;penam Ecol_ampC_BLA
+AE014075.1 Bado_rpoB_RIF peptide antibiotic;rifamycin antibiotic Bado_rpoB_RIF
+AE014075.1 Kpne_KpnH aminoglycoside antibiotic;carbapenem;cephalosporin;fluoroquinolone antibiotic;macrolide antibiotic;penam;penem;peptide antibiotic Kpne_KpnH
+AE014075.1 EC-13 cephalosporin EC-13
+AE014075.1 EC-14 cephalosporin EC-14
+AE014075.1 EC-15 cephalosporin EC-15
+AE014075.1 EC-16 cephalosporin EC-16
+AE014075.1 EC-18 cephalosporin EC-18
+AE014075.1 EC-19 cephalosporin EC-19
+AE014075.1 EC-5 cephalosporin EC-5
+AE014075.1 EC-8 cephalosporin EC-8
+AE014075.1 Sfle_acrA cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic Sfle_acrA

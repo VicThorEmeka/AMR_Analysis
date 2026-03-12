@@ -1,0 +1,35 @@
+FO834906.1 acrB cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic acrB
+FO834906.1 macB macrolide antibiotic macB
+FO834906.1 MexF diaminopyrimidine antibiotic;fluoroquinolone antibiotic;phenicol antibiotic MexF
+FO834906.1 MexI disinfecting agents and antiseptics;fluoroquinolone antibiotic;tetracycline antibiotic MexI
+FO834906.1 oleB macrolide antibiotic oleB
+FO834906.1 fosA5 aminoglycoside antibiotic;fluoroquinolone antibiotic;phosphonic acid antibiotic fosA5
+FO834906.1 mdtN disinfecting agents and antiseptics;nucleoside antibiotic mdtN
+FO834906.1 mexQ carbapenem;diaminopyrimidine antibiotic;disinfecting agents and antiseptics;macrolide antibiotic;phenicol antibiotic;tetracycline antibiotic mexQ
+FO834906.1 oqxA diaminopyrimidine antibiotic;fluoroquinolone antibiotic;glycylcycline;nitrofuran antibiotic;tetracycline antibiotic oqxA
+FO834906.1 oqxB diaminopyrimidine antibiotic;fluoroquinolone antibiotic;glycylcycline;nitrofuran antibiotic;tetracycline antibiotic oqxB
+FO834906.1 Kpne_acrA cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic Kpne_acrA
+FO834906.1 OpmB aminocoumarin antibiotic;macrolide antibiotic;monobactam;tetracycline antibiotic OpmB
+FO834906.1 FosA6 phosphonic acid antibiotic FosA6
+FO834906.1 Kpne_OmpK37 carbapenem;cephalosporin;cephamycin;monobactam;penam;penem Kpne_OmpK37
+FO834906.1 OprZ aminoglycoside antibiotic;cephalosporin;fluoroquinolone antibiotic;macrolide antibiotic OprZ
+FO834906.1 Bado_rpoB_RIF peptide antibiotic;rifamycin antibiotic Bado_rpoB_RIF
+FO834906.1 MCR-3.6 peptide antibiotic MCR-3.6
+FO834906.1 MCR-3.9 peptide antibiotic MCR-3.9
+FO834906.1 MCR-3.8 peptide antibiotic MCR-3.8
+FO834906.1 Kpne_KpnE aminoglycoside antibiotic;cephalosporin;disinfecting agents and antiseptics;macrolide antibiotic;peptide antibiotic;rifamycin antibiotic;tetracycline antibiotic Kpne_KpnE
+FO834906.1 Kpne_KpnF aminoglycoside antibiotic;cephalosporin;disinfecting agents and antiseptics;macrolide antibiotic;peptide antibiotic;rifamycin antibiotic;tetracycline antibiotic Kpne_KpnF
+FO834906.1 Kpne_KpnG aminoglycoside antibiotic;carbapenem;cephalosporin;fluoroquinolone antibiotic;macrolide antibiotic;penam;penem;peptide antibiotic Kpne_KpnG
+FO834906.1 MCR-3.3 peptide antibiotic MCR-3.3
+FO834906.1 OmpA peptide antibiotic OmpA
+FO834906.1 eptB peptide antibiotic eptB
+FO834906.1 ArnT peptide antibiotic ArnT
+FO834906.1 LptD aminocoumarin antibiotic;carbapenem;peptide antibiotic;rifamycin antibiotic LptD
+FO834906.1 MCR-3.41 peptide antibiotic MCR-3.41
+FO834906.1 MCR-3.14 peptide antibiotic MCR-3.14
+FO834906.1 MCR-3.36 peptide antibiotic MCR-3.36
+FO834906.1 MCR-3.25 peptide antibiotic MCR-3.25
+FO834906.1 MCR-3.16 peptide antibiotic MCR-3.16
+FO834906.1 MCR-3.18 peptide antibiotic MCR-3.18
+FO834906.1 MCR-3.13 peptide antibiotic MCR-3.13
+FO834906.1 MdtQ carbapenem;cephalosporin;cephamycin;monobactam;penam;penem MdtQ
